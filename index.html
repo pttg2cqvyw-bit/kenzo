@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="icon"  href="mon-portfolio/profil site.jpeg">
+</head>
+<body>
+    <header>
+        <h1 class="titre">Le club des ingenieurs!</h1>
+
+    </header>
+    <section class="welcome">
+        <h2>Bienvenue sur mon portfolio</h2>
+        <img  class="image-logo" src="mon-portfolio/profil site.jpeg" alt="">
+    </section>
+
+    <nav> 
+        <ul class="nav-links">
+            <li><a style="color: white;" href="#a-propos">A propos</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main class="main-content">
+        <div class="section">
+            <h2>A propos de nous</h2>
+            <p class="about-paragraph">
+                Nous sommes une equipe de developpeurs passionnes specialises dans la creation de solutions web innovantes. Avec des annees d'experience dans l'industrie, nous nous engageons a fournir des services de haute qualite qui repondent aux besoins uniques de nos clients.
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam cumque blanditiis commodi assumenda? Placeat id cumque quod accusantium, error odit provident quasi libero, ab enim soluta numquam dolorem eius alias optio autem nihil quia animi veniam nisi doloribus! Aut, optio!
+            </p>
+        </div>
+        <div class="section">
+            <h2> Nos experiences</h2>
+            <div class="exp-images-div">
+                <img class="exp-images" src="mon-portfolio/developpement-web-service.jpg" alt="">
+                <img class="exp-images" src="mon-portfolio/e-commerce-image.jpg" alt="">
+            </div>
+        </div>
+        
+        <section class="section">
+            <h2>Nos services</h2>
+            <div class="services-grid-div">
+                <div class="service-item">
+                    <div class="nos-service-images-div">
+                        <img src="mon-portfolio/capsygn end.jpeg" alt="">
+                        <h3></h3>
+                    </div>
+                    <p class="description">
+                        Développement web sur mesure pour répondre aux besoins spécifiques de votre entreprise : sites responsives, performants et sécurisés. De l'audit au déploiement, nous assurons UI/UX, intégration, optimisation SEO et maintenance pour un produit fiable et évolutif.
+                    </p>
+                </div>
+                <div class="service-item">
+                     <div class="nos-service-images-div">
+                        <img style="width: 250px;" src="mon-portfolio/developpement-web-service.jpg" alt="">
+                        <h3></h3>
+                    </div>
+                    <p class="description">
+                        Création de boutiques en ligne performantes et attrayantes. Nous concevons des plateformes e-commerce personnalisées, optimisées pour la conversion et l'expérience utilisateur, intégrant des solutions de paiement sécurisées et des outils de gestion efficaces.
+                    </p>
+                </div>
+                <div class="service-item">
+                     <div class="nos-service-images-div">
+                        <img style="width: 500px;" src="mon-portfolio/WhatsApp Image 2026-01-30 at 06.51.32 (3).jpeg" alt="">
+                        <h3></h3>
+                    </div>
+                    <p class="description">
+                        Conception d'applications mobiles intuitives et performantes pour iOS et Android. Nous développons des applications natives et hybrides, axées sur l'expérience utilisateur, la performance et la sécurité, adaptées aux besoins spécifiques de votre entreprise.
+                    </p>
+                </div>
+                <div class="service-item">
+                        <div class="nos-service-images-div">
+                            <img style="width: 500px;" src="mon-portfolio/Revamp Your Style_ 15 Unique Menswear Outfit….jpeg" alt="">
+                            <h3></h3>
+                        </div>
+                        <p class="description">
+                            Solutions de marketing digital complètes pour augmenter votre visibilité en ligne. Nous proposons des stratégies SEO, campagnes publicitaires, gestion des réseaux sociaux et création de contenu pour attirer et fidéliser votre audience.
+                        </p>
+                </div>
+            </div>
+        </section>
+        
+        <div class="overlapping-image-div">
+            <h2>Contactez nous</h2>
+            <img src="" alt="">
+            <form action="">
+                <label for="name">Nom:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+
+        
+    </main>
+    <footer>
+        <p>&copy; 2024 Mon portfolio. Tous droits reserves. 2025</p>
+    </footer>
+</body>
+</html>
+
+<style>
+    body{
+        margin: 0;
+    }
+    header{
+        background-color: blue;
+        text-align: center;
+        position: fixed;
+        width: 100%;
+        z-index: 100;
+        top: 0;
+    }
+    h1{
+        border: 5px solid #fff;
+        display: inline-block;
+        border-radius: 35px;
+        padding: 2px 15px;
+        text-transform: uppercase;
+        color: #fff;
+    }
+    .welcome{
+        max-width: 100%;
+        display: flex;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        height: 280px;
+        margin:  auto;
+        margin-top: 90px;
+        background-color: #335599;
+    }
+
+    .welcome img{
+        position: absolute;
+        margin-top: 45px;
+        width: 200px;
+        right: 80px;
+        height: 200px;
+        border-radius: 50%;
+    }
+    .welcome h2{
+        position: absolute;
+        color: black;
+        top: 30%;
+        left: 30%;
+        font-size: 29px;
+        font-weight: bold;
+    }
+    nav{
+        position: sticky;
+        top: 90px;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        list-style: none;
+        background-color: #333;
+        color: #fff;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: white;
+    }
+    h2{
+        color: blue;
+    }
+    .main-content{
+        width: 100%;
+        max-width: 1000px;
+        margin: 60px auto;
+        box-shadow: 0 1px 5px;
+        padding: 10px
+    }
+    .exp-images-div{
+        display: flex;
+        justify-content: space-evenly;
+        margin: 2px;
+    }
+    .exp-images-div img{
+        width: 300px;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+</style>

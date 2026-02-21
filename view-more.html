@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View More Example</title>
+  <style>
+    .content {
+      max-height: 100px;
+      overflow: hidden;
+      transition: max-height 0.5s ease;
+    }
+    .content.expanded {
+      max-height: 500px;
+    }
+    .view-more-btn {
+      color: blue;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="content" id="content">
+    <p>
+      This is the visible part of the text. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      <br><br>
+      This is the hidden part that will be revealed when you click "View More". It can contain more text, images, or anything else.
+    </p>
+  </div>
+  <button class="view-more-btn" id="toggleBtn">View More</button>
+
+  <script>
+    const content = document.getElementById('content');
+    const toggleBtn = document.getElementById('toggleBtn');
+
+    toggleBtn.addEventListener('click', () => {
+      content.classList.toggle('expanded');
+      toggleBtn.textContent = content.classList.contains('expanded') ? 'View Less' : 'View More';
+    });
+  </script>
+</body>
+</html>
